@@ -26,7 +26,7 @@ propose what I believe will be an improved system.
 ## Desired features
 
 * Provide a version-controlled, single point of entry of Perl 6
-  source file
+  Pod (or Github-flavored Markdown)source file
 
 * Automatic scheduling of posts by the system via file name similar
   to the Perl 5 system
@@ -34,3 +34,10 @@ propose what I believe will be an improved system.
 * Automatic previewing site before and after the scheduled posting
 
 * Allow attached comments (and associated notifications)
+
+## Possible solutions
+
+1. Use a Perl 6 repo for keeping the source files
+
+Use **perl6.org** build tools to (1) convert the source files to Wordpress-compatible html and (2) use the Wordpress API to publish drafts and scheduled posts.
+
