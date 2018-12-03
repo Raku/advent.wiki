@@ -31,5 +31,6 @@ propose what I believe will be an improved system.
 * Automatic scheduling of posts by the system via file name similar
   to the Perl 5 system
 
-* Automatic previewing site before and after the scheduled postin
+* Automatic previewing site before and after the scheduled posting
 
+* Allow attached comments (and associated notifications)
